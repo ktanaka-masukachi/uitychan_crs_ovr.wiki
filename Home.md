@@ -34,7 +34,7 @@ File->Build Settings -> player settings
 Setting for PC, Mac & Linux Standalone ->
 Other Settings  
 
-- Rendering -> Virtual Reality Supprtのチェックを外す。  
+- Rendering -> Virtual Reality Supprtのチェックを入れる。  
 このチェックを入れるだけでUnityがOculusをサポートする。
 
 試しにこの状態で実行するとUnityのConsoleには下記のWarningが表示された。Oculus側は音は鳴るものの画面は真っ暗。
