@@ -1,5 +1,3 @@
-## Candy Rock StarをOculus対応したメモ
-
 ### 素材
 ユニティちゃんライブステージ！ -Candy Rock Star-  
 http://unity-chan.com/download/releaseNote.php?id=CandyRockStar  
